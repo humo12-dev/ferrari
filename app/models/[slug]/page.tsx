@@ -7,9 +7,12 @@ export function generateStaticParams() {
 }
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
+  const car = cars.find((c) => c.id === slug);
+  if (!car) notFound();
   return {
-    title:
-      "Ferrari " + cars.find((c) => c.id === slug)?.name + " — Характеристики",
+    title: "Ferrari " + car.name + " — Характеристики",
+    description: `Ferrari ${car.name} (${car.year}) — ${car.power} л.с. Объём двигателя, крутящий момент, разгон до 100 км/ч и особенности конструкции.`,
+    alternates: { canonical: "/models/" + car.id },
   };
 }
 export default async function Page({ params }: Props) {

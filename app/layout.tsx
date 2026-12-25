@@ -1,6 +1,8 @@
 import "@fontsource-variable/manrope";
 import "./style.css";
+import { siteUrl } from "./site";
 export const metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Ferrari — Коллекция V8",
   description:
     "Три поколения среднемоторных Ferrari. Характеристики, галерея и 3D-обзор 458 Spider.",
