@@ -1,0 +1,40 @@
+node_modules
+.next
+*.log
+*.tsbuildinfo
+next-env.d.ts
+
+# Local dependencies and package cache
+.pnpm-store/
+.pnp.*
+.npm/
+
+# Build outputs, test reports and hosting state
+/out/
+/build/
+/dist/
+/coverage/
+/.vercel/
+/.turbo/
+.cache/
+
+# Local environment and private keys
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editors and OS metadata
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Separate local Git repository
+/car website/
